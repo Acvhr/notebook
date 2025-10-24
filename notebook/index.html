@@ -1,0 +1,64 @@
+
+    <!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Not Defteri</title>
+  <!-- Google Font -->
+  <!-- <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet"> -->
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <header class="card-header">
+        <div class="brand">
+          <div class="logo">ND</div>
+          <div>
+            <h1>Not Defteri</h1>
+   
+          </div>
+        </div>
+        <div class="muted-note">Tasarım: sade, modern ve mobil uyumlu</div>
+      </header>
+
+      <form class="note-form" onsubmit="return false;">
+
+
+        <div>
+          <label for="note">Not</label>
+          <textarea id="note" placeholder="Notunuzu buraya yazın..."></textarea>
+        </div>
+
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-top:8px">
+          
+          <div class="actions">
+            <button type="button" class="btn ghost">Temizle</button>
+            <button type="button" class="btn save">Kaydet</button>
+          </div>
+        </div>
+      </form>
+    </div>
+
+    <aside class="sidebar">
+
+ <section class="notes-section card">
+  <h2>Notlarım</h2>
+  <ul id="noteList">
+
+
+
+  </ul>
+</section>
+
+
+
+    </aside>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
